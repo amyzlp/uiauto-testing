@@ -1,0 +1,40 @@
+# 环境配置
+env: test
+
+test:
+  base_url: "https://example.com"
+  timeout: 30
+  browser: chromium  # chromium / firefox / webkit
+  headless: false
+  slow_mo: 0
+  locale: "zh-CN"
+  viewport:
+    width: 1920
+    height: 1080
+  # Trace 配置：记录用例执行过程，失败时可回放调试
+  # on = 始终录制 | off = 关闭 | retain-on-failure = 仅失败时保留
+  trace: retain-on-failure
+
+staging:
+  base_url: "https://staging.example.com"
+  timeout: 30
+  browser: chromium
+  headless: true
+  slow_mo: 0
+  locale: "zh-CN"
+  viewport:
+    width: 1920
+    height: 1080
+  trace: retain-on-failure
+
+prod:
+  base_url: "https://www.example.com"
+  timeout: 30
+  browser: chromium
+  headless: true
+  slow_mo: 0
+  locale: "zh-CN"
+  viewport:
+    width: 1920
+    height: 1080
+  trace: off
